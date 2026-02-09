@@ -1,0 +1,227 @@
+.appoint {
+    width: 80%;
+    height: 800px;
+    padding-bottom: 60px;
+    overflow-y: scroll;
+    scrollbar-width: thin;
+}
+
+
+/*========== HEADER SECTION ========= */
+.header_section {
+    width: 100%;
+    height: 70px;
+    padding: 10px;
+    display: flex;
+    justify-content: space-between;
+    background-color: grey;
+    position: sticky;
+    top: -2px;
+    padding-top: 10px;
+}
+
+.right_section {
+    width: 25%;
+    height: 100%;
+    display: flex;
+    justify-content: space-evenly;
+
+    nav {
+        width: 40px;
+        height: 40px;
+        border-radius: 10px;
+        background-color: white;
+        color: black;
+        align-items: center;
+        display: flex;
+        justify-content: center;
+        font-size: var(--font-normal);
+        font-weight: var(--bold);
+    }
+
+    .search_div {
+        width: 220px;
+        height: 40px;
+        padding: 8px;
+        display: flex;
+        gap: 10px;
+        border-radius: 10px;
+        font-size: 20px;
+        font-weight: 800;
+        background-color: white;
+        box-shadow: 0 4px 8px rgba(216, 208, 208, 0.5);
+
+
+        input {
+            height: 100%;
+        }
+    }
+}
+
+.left_section {
+    display: flex;
+    width: 400px;
+    height: 100%;
+    justify-content: space-evenly;
+
+    div {
+        width: 40px;
+        height: 40px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        background-color: white;
+        border-radius: 10px;
+        box-shadow: 0 4px 8px rgba(216, 208, 208, 0.5);
+
+        .yellow_icon {
+            color: orange;
+            font-size: var(--font-normal);
+        }
+
+        .green_icon {
+            color: green;
+            font-size: var(--font-normal);
+        }
+
+        .red_icon {
+            color: rgb(200, 68, 68);
+            font-size: var(--font-normal);
+        }
+    }
+
+    section {
+        width: 120px;
+        height: 60px;
+        padding: 10px;
+
+        span {
+            font-size: 22px;
+        }
+
+        p {
+            font-size: 15px;
+            font-weight: 800;
+        }
+    }
+
+    img {
+        width: 60px;
+        height: 60px;
+        border-radius: 50%;
+        object-fit: cover;
+    }
+}
+
+/* ========= HEADER SECTION ENDS HERE ========= */
+
+
+
+
+
+
+/*========== QUEUE SECTION ========= */
+.queue_section {
+    width: 100%;
+    height: 90px;
+    border-bottom: 2px solid black;
+    display: flex;
+    justify-content: space-between;
+    padding: 10px;
+    align-items: center;
+}
+
+.queue1 {
+    display: flex;
+    gap: 10px;
+
+    span {
+        font-size: 25px;
+        margin-top: 2px;
+        font-weight: 800;
+    }
+
+    .icon {
+        font-size: 20px;
+    }
+}
+
+.queue2 {
+    display: flex;
+    gap: 10px;
+}
+
+/* ========= QUEUE SECTION ENDS HERE ========= */
+
+
+
+
+
+
+/*========== TOTAL SECTION ========= */
+.main_section {
+    margin: auto;
+    width: 80%;
+    height: 800px;
+    margin-top: 35px;
+    padding: 15px;
+    /* background-color: grey; */
+}
+
+.total_visits {
+    width: 100%;
+    height: 200px;
+    display: flex;
+    gap: 20px;
+
+    div {
+        width: 350px;
+        height: 130px;
+        border-radius: 10px;
+        border: 2px solid lightgrey;
+        box-shadow: 0 4px 8px rgba(216, 208, 208, 0.5);
+        display: flex;
+        padding: 10px;
+
+        .aside1 {
+            width: 30%;
+            height: 100%;
+
+            img {
+                width: 80%;
+                height: auto;
+                object-fit: cover;
+            }
+        }
+
+        .aside2 {
+            width: 70%;
+            display: grid;
+            grid-template-columns: 1fr;
+            margin: auto;
+            gap: 7px;
+
+            span {
+                font-size: 20px;
+                margin-top: 2px;
+                font-weight: 800;
+            }
+            b{
+                font-size: 28px;
+            }
+        }
+    }
+}
+
+.table_section{
+    width: 90%;
+    height: 500px;
+    /* background-color: red; */
+    margin: auto;
+
+    table{
+        width: 100%;
+        border: 1px;
+    }
+}
+/* ========= TOTAL SECTION ENDS HERE ========= */
